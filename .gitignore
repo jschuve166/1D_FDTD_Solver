@@ -1,0 +1,22 @@
+# macOS files
+.DS_Store
+
+# C++ build artifacts
+build/
+*.o
+*.obj
+*.exe
+*.out
+.cache/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Reference material
+FDTD_Solver_Reference.pdf
