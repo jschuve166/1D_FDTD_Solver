@@ -5,9 +5,9 @@ A personal educational project implementing a one-dimensional Finite-Difference 
 ## How to run
 
 ```sh
-python3 -m pip install matplotlib imageio-ffmpeg
-make -C cpp plot PLOT_ARGS=--nosave  # Generate Animation only
-make -C cpp plot PLOT_ARGS=--save    # Save
+make -C cpp run      # Run the solver
+make -C cpp preview  # Open the live animation
+make -C cpp save     # Save plot_outputs/efield_animation.mp4
 ```
 
 ## Reference
