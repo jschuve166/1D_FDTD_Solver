@@ -5,7 +5,7 @@ CXXFLAGS := -std=c++17 -Wall -Wextra -pedantic # Use C++17 and enable common, ex
 SOURCES := $(wildcard *.cpp) # Collect all .cpp files directly in this directory (not subdirectories).
 HEADERS := $(wildcard *.hpp *.h) # Collect headers so changes to them trigger a rebuild.
 
-.PHONY: all run clean # Treat these names as actions even if files with these names exist.
+.PHONY: all run plot clean # Treat these names as actions even if files with these names exist.
 
 all: main # Default action for plain "make": build the main executable.
 
@@ -14,6 +14,9 @@ main: $(SOURCES) $(HEADERS) Makefile # Rebuild if main is missing or any depende
 
 run: main # Build main if needed before running it with "make run".
 	./main # Run the executable from this directory; start this line with a tab.
+
+plot: run
+	python3 ../python/E_Field_Animate.py $(PLOT_ARGS)
 
 clean: # "make clean" removes the compiled executable.
 	rm -f main # Delete main; -f tolerates a missing file; start this line with a tab.
