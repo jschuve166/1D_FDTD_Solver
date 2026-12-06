@@ -6,8 +6,8 @@ A personal educational project implementing a one-dimensional Finite-Difference 
 
 ```sh
 make -C cpp run      # Run the solver
-make -C cpp preview  # Open the live animation
-make -C cpp save     # Save plot_outputs/efield_animation.mp4
+make -C cpp preview  # Run the solver, Open the live animation
+make -C cpp save     # Run the solver, Save plot_outputs/efield_animation.mp4
 ```
 
 ## Reference
